@@ -19,4 +19,5 @@ Stran bo izdelana s pomočjo odprtokodnega CMS-a "WordPress".
 
 ### WordPress
 WordPress je odprtokodni sistem, ki se uporablja kot orodje za postavitev in urejanje spletne strani. Gre za tako imenovani CMS (angl. Content Management System), kar bi v slovenščino lahko prevedli kot ‘sistem za urejanje vsebin’.
+
 ![](https://s.w.org/about/images/logos/wordpress-logo-stacked-rgb.png)
